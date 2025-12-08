@@ -16,6 +16,10 @@ export enum GameGenre {
   PUZZLE = 'puzzle',
   SIMULATION = 'simulation',
   PLATFORMER = 'platformer',
+  MMO = 'mmo',
+  HORROR = 'horror',
+  FIGHTING = 'fighting',
+  OTHER = 'other',
 }
 
 export interface Game {
